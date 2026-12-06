@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "version": 2,
+  "fields": {
+    "location": {
+      "label": "Location",
+      "description": "Auto uses your bar's time zone city.",
+      "type": "geolocation",
+      "default": { "mode": "auto", "name": "Auto" }
+    },
+    "sensor_url": {
+      "label": "Room sensor URL",
+      "description": "Optional JSON endpoint (temperature, humidity).",
+      "type": "string",
+      "max_length": 128,
+      "default": ""
+    },
+    "indoor_c": {
+      "label": "Room temperature (°C)",
+      "type": "integer",
+      "default": 21,
+      "min": 10,
+      "max": 32,
+      "step": 1
+    },
+    "indoor_rh": {
+      "label": "Room humidity (%)",
+      "type": "integer",
+      "default": 50,
+      "min": 20,
+      "max": 80,
+      "step": 5
+    },
+    "units": {
+      "label": "Units",
+      "type": "enum",
+      "default": "celsius",
+      "options": [
+        { "value": "celsius", "label": "°C, km/h" },
+        { "value": "fahrenheit", "label": "°F, mph" }
+      ]
+    },
+    "refresh_minutes": {
+      "label": "Refresh interval (min)",
+      "type": "integer",
+      "default": 15,
+      "min": 5,
+      "max": 60,
+      "step": 5
+    },
+    "chime": {
+      "label": "Chime when ready to open",
+      "type": "boolean",
+      "default": true
+    }
+  }
+}
